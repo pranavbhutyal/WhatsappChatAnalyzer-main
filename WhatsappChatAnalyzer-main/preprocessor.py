@@ -18,7 +18,7 @@ def preprocess(data):
     try:
         df['message_date'] = pd.to_datetime(df['message_date'], format='%d/%m/%y, %I:%M %p', errors='coerce')
     except Exception as e:
-        print(f"🚨 Date parsing error: {e}")
+        print(f"🚨 Date parsing errorssss: {e}")
 
     df.rename(columns={'message_date': 'date'}, inplace=True)
 
